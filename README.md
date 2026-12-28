@@ -35,3 +35,19 @@ O projeto combina tipografia, cores suaves e animações fluidas para transmitir
 - CSS3 (variáveis, animações, mask, gradients)
 - JavaScript Vanilla
 - Fontes customizadas via Wix
+
+## ✍️ Autor
+
+Desenvolvido por **[José Rodrigues]**  
+Designer Gráfico & Engenheiro de Software  
+
+Unindo design e código para criar experiências visuais funcionais e profissionais.
+
+- [LinkedIn](www.linkedin.com/in/ijrodrigues)
+- [GitHub](iijrodriguess-git)
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT.
