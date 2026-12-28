@@ -44,7 +44,7 @@ Designer Gráfico & Engenheiro de Software
 Unindo design e código para criar experiências visuais funcionais e profissionais.
 
 - [LinkedIn](www.linkedin.com/in/ijrodrigues)
-- [GitHub](iijrodriguess-git)
+- [GitHub](iijrodriguess-git/JRodrigues)
 
 ---
 
