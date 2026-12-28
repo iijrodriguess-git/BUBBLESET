@@ -4,7 +4,7 @@ Uma experiência visual interativa criada para a **Bubble Set**, focada em desen
 Bolhas sobem pela tela e podem ser estouradas, reforçando a mensagem de que todo talento começa como uma ideia em ascensão.
 
 **Demonstração ao vivo:**  
-[https://seu-usuario.github.io/bubble-set](https://iijrodriguess-git.github.io/BUBBLESET/)
+[https://iijrodriguess-git.github.io/BUBBLESET/](https://iijrodriguess-git.github.io/BUBBLESET/)
 
 ---
 
